@@ -1,0 +1,16 @@
+[
+  {
+    "name": "serpi",
+    "age": "20",
+    "type": "gato",
+    "color": "blanco",
+    "enfermedad": "diarrea"
+  },
+  {
+    "name": "Puff",
+    "age": "70",
+    "type": "canino",
+    "color": "marron",
+    "enfermedad": "gripe"
+  }
+]
